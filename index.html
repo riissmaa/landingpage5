@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PinkyPaws | Pet Care & Supplies</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Quicksand:wght@400;700&display=swap');
+        
+        body { font-family: 'Quicksand', sans-serif; background-color: #fff5f7; color: #4a4a4a; }
+        h1, h2, h3, .brand { font-family: 'Fredoka', sans-serif; }
+
+        /* Sticky Navbar Effect */
+        .nav-sticky {
+            background-color: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(8px);
+            box-shadow: 0 4px 15px rgba(255, 182, 193, 0.2);
+            padding: 0.8rem 2.5rem !important;
+        }
+
+        .hero-section {
+            background: linear-gradient(rgba(255, 192, 203, 0.3), rgba(255, 255, 255, 0.5)), url('https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .pink-soft { background-color: #ffb6c1; }
+        .text-pink-soft { color: #ffb6c1; }
+        .pink-hover:hover { background-color: #ff9fb3; }
+        
+        .card-pink {
+            background: white;
+            border: 2px solid #ffe4e8;
+            transition: all 0.3s ease;
+        }
+        .card-pink:hover {
+            transform: translateY(-5px);
+            border-color: #ffb6c1;
+            box-shadow: 0 10px 20px rgba(255, 182, 193, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 p-6 px-10 flex justify-between items-center transition-all duration-300">
+        <div class="flex items-center gap-2 text-2xl font-bold text-pink-500 brand">
+            <i class="fas fa-paw"></i> PinkyPaws
+        </div>
+        <div class="hidden md:flex gap-10 text-sm font-bold uppercase tracking-widest text-gray-500">
+            <a href="#about" class="hover:text-pink-400 transition">About</a>
+            <a href="#gallery" class="hover:text-pink-400 transition">Products</a>
+            <a href="#testimonials" class="hover:text-pink-400 transition">Vibe</a>
+            <a href="#footer" class="hover:text-pink-400 transition">Contact</a>
+        </div>
+        <button class="pink-soft pink-hover text-white px-6 py-2 rounded-full font-bold shadow-md transition">Cek Koleksi</button>
+    </nav>
+
+    <section id="home" class="hero-section min-h-screen flex flex-col items-center justify-center text-center px-4">
+        <h1 class="text-5xl md:text-7xl text-pink-500 mb-4 drop-shadow-sm">Kasih Sayang di Setiap Cakupan!</h1>
+        <p class="text-lg md:text-xl text-gray-600 max-w-2xl mb-10 font-medium">"Kesehatan dan kebahagiaan anabul Anda adalah prioritas utama kami dengan sentuhan cinta yang lembut."</p>
+        <div class="flex gap-4">
+            <a href="#gallery" class="pink-soft pink-hover text-white px-10 py-4 rounded-full font-bold text-lg shadow-lg transition transform hover:scale-105">Belanja Sekarang</a>
+        </div>
+    </section>
+
+    <section id="about" class="py-32 px-10 max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+        <div class="relative">
+            <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=600&q=80" alt="Happy Dog" class="rounded-[3rem] shadow-2xl border-8 border-white">
+            <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-3xl shadow-xl flex items-center gap-4">
+                <div class="w-12 h-12 pink-soft rounded-full flex items-center justify-center text-white">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div>
+                    <p class="font-bold text-pink-500">Premium Care</p>
+                    <p class="text-xs text-gray-400">Trusted by Owners</p>
+                </div>
+            </div>
+        </div>
+        <div>
+            <h2 class="text-4xl text-pink-500 mb-6 leading-tight">Kelembutan Ekstra untuk Sahabat Bulu</h2>
+            <p class="text-gray-500 text-lg leading-relaxed mb-8">PinkyPaws hadir karena kami percaya anabul berhak mendapatkan yang terbaik. Produk kami dipilih secara khusus menggunakan bahan organik yang ramah lingkungan dan nyaman bagi kulit sensitif hewan kesayangan Anda.</p>
+            <div class="space-y-4">
+                <div class="flex items-center gap-3"><i class="fas fa-check text-pink-400"></i> <span class="font-bold">Nutrisi Alami & Higienis</span></div>
+                <div class="flex items-center gap-3"><i class="fas fa-check text-pink-400"></i> <span class="font-bold">Aksesoris Pink Soft Elegan</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-32 bg-pink-50">
+        <div class="text-center mb-16 px-4">
+            <h2 class="text-4xl text-pink-500 mb-2">Koleksi Favorit Anabul</h2>
+            <p class="text-gray-400 font-bold uppercase tracking-widest text-xs">Pilihan Terbaik Minggu Ini</p>
+        </div>
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 px-6">
+            <div class="card-pink p-5 rounded-3xl">
+                <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?auto=format&fit=crop&w=400&q=80" class="w-full h-56 object-cover rounded-2xl mb-4">
+                <h3 class="text-xl font-bold mb-2">Nutrisi Sehat Pinky</h3>
+                <p class="text-pink-500 font-bold mb-4">Rp 95.000</p>
+                <button class="w-full py-3 rounded-xl border-2 border-pink-200 text-pink-400 font-bold hover:bg-pink-100 transition">Beli Sekarang</button>
+            </div>
+            <div class="card-pink p-5 rounded-3xl">
+                <img src="https://images.unsplash.com/photo-1545249390-6bdfa286032f?auto=format&fit=crop&w=400&q=80" class="w-full h-56 object-cover rounded-2xl mb-4">
+                <h3 class="text-xl font-bold mb-2">Mainan Kunyah Playful</h3>
+                <p class="text-pink-500 font-bold mb-4">Rp 45.000</p>
+                <button class="w-full py-3 rounded-xl border-2 border-pink-200 text-pink-400 font-bold hover:bg-pink-100 transition">Beli Sekarang</button>
+            </div>
+            <div class="card-pink p-5 rounded-3xl">
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=400&q=80" class="w-full h-56 object-cover rounded-2xl mb-4">
+                <h3 class="text-xl font-bold mb-2">Kasur Bulu Awan</h3>
+                <p class="text-pink-500 font-bold mb-4">Rp 185.000</p>
+                <button class="w-full py-3 rounded-xl border-2 border-pink-200 text-pink-400 font-bold hover:bg-pink-100 transition">Beli Sekarang</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-32 px-6">
+        <h2 class="text-4xl text-center text-pink-500 mb-16 italic">Suara Hati Pemilik Anabul</h2>
+        <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-10">
+            <div class="bg-white p-8 rounded-3xl shadow-sm border-b-4 border-pink-200 italic">
+                <p class="text-gray-500 leading-relaxed">"Kucing saya sangat suka dengan kasur awannya! Warnanya pink-nya sangat cantik dan pas dengan dekorasi rumah saya."</p>
+                <div class="mt-6 flex items-center gap-3 not-italic">
+                    <div class="w-10 h-10 pink-soft rounded-full flex items-center justify-center text-white font-bold">SR</div>
+                    <span class="font-bold text-gray-700">Sari Riana</span>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-3xl shadow-sm border-b-4 border-pink-200 italic">
+                <p class="text-gray-500 leading-relaxed">"Nutrisinya sangat bagus, bulu anjing saya jadi jauh lebih lembut dan berkilau. Pelayanan PinkyPaws sangat ramah!"</p>
+                <div class="mt-6 flex items-center gap-3 not-italic">
+                    <div class="w-10 h-10 pink-soft rounded-full flex items-center justify-center text-white font-bold">BK</div>
+                    <span class="font-bold text-gray-700">Budi Kusuma</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer" class="bg-pink-500 text-white pt-24 pb-10">
+        <div class="max-w-6xl mx-auto px-10 grid md:grid-cols-3 gap-16 border-b border-pink-400 pb-16">
+            <div>
+                <h3 class="text-2xl font-bold mb-6 brand">PinkyPaws Care</h3>
+                <p class="text-sm opacity-90 leading-relaxed italic">Jl. Kelembutan No. 123, Kawasan Ceria, Jakarta (Fiktif)</p>
+                <p class="text-sm opacity-90 mt-2 font-bold"><i class="fas fa-phone mr-2"></i> +62 812-9988-7766</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6 uppercase tracking-widest text-sm">Quick Links</h4>
+                <ul class="text-sm space-y-3 opacity-90">
+                    <li><a href="#about" class="hover:underline">Tentang Kami</a></li>
+                    <li><a href="#gallery" class="hover:underline">Produk Unggulan</a></li>
+                    <li><a href="#testimonials" class="hover:underline">Testimonial</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6 uppercase tracking-widest text-sm">Follow Socials</h4>
+                <div class="flex gap-6 text-2xl">
+                    <a href="#" class="hover:scale-110 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:scale-110 transition"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="hover:scale-110 transition"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-10 text-[10px] opacity-60 uppercase tracking-[0.4em]">
+            © 2026 PinkyPaws Pet Supplies - Vocational SMK Project
+        </div>
+    </footer>
+
+    <script>
+        // Navbar Scroll Logic
+        window.addEventListener('scroll', function() {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('nav-sticky');
+            } else {
+                nav.classList.remove('nav-sticky');
+            }
+        });
+    </script>
+</body>
+</html>
